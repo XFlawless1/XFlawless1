@@ -8,14 +8,6 @@ DevOps engineer at [BrowserStack](https://www.browserstack.com), based in India.
 
 A tool that ports PS5 executables to Linux and Windows. I work on its system library implementations: sockets and timeouts, TLS and certificates, libc and kernel behaviour, and font handling.
 
-### Projects
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**terraform-api**](https://github.com/XFlawless1/terraform-api) | Provisions PostgreSQL with replication on AWS, with an approval step before any change is applied | FastAPI, Terraform, Ansible |
-| [**ETL-project**](https://github.com/XFlawless1/ETL-project) | Validates sales data from S3, joins it with dimension tables and builds customer and sales data marts | PySpark, MySQL, S3 |
-| [**MyApp**](https://github.com/XFlawless1/MyApp) | Go, Next.js and WordPress services, each with its own workflow to lint, build and publish a Docker image | GitHub Actions, Docker |
-
 ### Certifications
 
 - [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/d7bf6eb6-c003-40ad-9293-af3326f7b398/public_url)
