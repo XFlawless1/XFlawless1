@@ -1,36 +1,34 @@
-<!--
-**XFlawless1/XFlawless1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shrey 👋
 
-Here are some ideas to get you started:
+DevOps engineer at [BrowserStack](https://www.browserstack.com), based in India. I automate infrastructure, and I contribute to open-source systems software in C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
-<div id="badges" align="center">
-<a href="https://www.linkedin.com/in/shreyratna/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white"></img>
-</a><br>
-<img src="https://komarev.com/ghpvc/?username=XFlawless1&style=flat-square&color=blue" alt=""/>
-</div>
----
+### Open source
 
-### :woman_technologist: About Me :
-I am a  from India.
+**[AnyPS5](https://github.com/boykopovar/AnyPS5)** · [50+ merged pull requests](https://github.com/boykopovar/AnyPS5/pulls?q=is%3Apr+author%3AXFlawless1+is%3Amerged)
 
-- 📫 How to reach me:  [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/shreyratna/)
-# :fire: My Stats :
+A tool that ports PS5 executables to Linux and Windows. I work on its system library implementations: sockets and timeouts, TLS and certificates, libc and kernel behaviour, and font handling.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=XFlawless1&theme=dark&hide_border=true)](https://git.io/streak-stats)
+### Projects
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=XFlawless1&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**terraform-api**](https://github.com/XFlawless1/terraform-api) | Provisions PostgreSQL with replication on AWS, with an approval step before any change is applied | FastAPI, Terraform, Ansible |
+| [**ETL-project**](https://github.com/XFlawless1/ETL-project) | Validates sales data from S3, joins it with dimension tables and builds customer and sales data marts | PySpark, MySQL, S3 |
+| [**MyApp**](https://github.com/XFlawless1/MyApp) | Go, Next.js and WordPress services, each with its own workflow to test, lint and publish a Docker image | GitHub Actions, Docker |
 
+### Tools
 
+![Terraform](https://img.shields.io/badge/Terraform-24292f?style=flat-square&logo=terraform&logoColor=A67FEC)
+![Ansible](https://img.shields.io/badge/Ansible-24292f?style=flat-square&logo=ansible&logoColor=FF5850)
+![AWS](https://img.shields.io/badge/AWS-24292f?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=4AA8FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=4AA8FF)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=FFD43B)
+![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=2DD4BF)
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=6BA6E8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=7FB2E5)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-24292f?style=flat-square&logo=apachespark&logoColor=FF8A4C)
+
+### Get in touch
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shreyratna/)
