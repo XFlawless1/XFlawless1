@@ -16,6 +16,11 @@ A tool that ports PS5 executables to Linux and Windows. I work on its system lib
 | [**ETL-project**](https://github.com/XFlawless1/ETL-project) | Validates sales data from S3, joins it with dimension tables and builds customer and sales data marts | PySpark, MySQL, S3 |
 | [**MyApp**](https://github.com/XFlawless1/MyApp) | Go, Next.js and WordPress services, each with its own workflow to lint, build and publish a Docker image | GitHub Actions, Docker |
 
+### Certifications
+
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/d7bf6eb6-c003-40ad-9293-af3326f7b398/public_url)
+- Google Cloud Associate Cloud Engineer (2023–2026)
+
 ### Tools
 
 ![Terraform](https://img.shields.io/badge/Terraform-24292f?style=flat-square&logo=terraform&logoColor=A67FEC)
