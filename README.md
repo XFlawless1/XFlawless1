@@ -14,7 +14,7 @@ A tool that ports PS5 executables to Linux and Windows. I work on its system lib
 | :-- | :-- | :-- |
 | [**terraform-api**](https://github.com/XFlawless1/terraform-api) | Provisions PostgreSQL with replication on AWS, with an approval step before any change is applied | FastAPI, Terraform, Ansible |
 | [**ETL-project**](https://github.com/XFlawless1/ETL-project) | Validates sales data from S3, joins it with dimension tables and builds customer and sales data marts | PySpark, MySQL, S3 |
-| [**MyApp**](https://github.com/XFlawless1/MyApp) | Go, Next.js and WordPress services, each with its own workflow to test, lint and publish a Docker image | GitHub Actions, Docker |
+| [**MyApp**](https://github.com/XFlawless1/MyApp) | Go, Next.js and WordPress services, each with its own workflow to lint, build and publish a Docker image | GitHub Actions, Docker |
 
 ### Tools
 
